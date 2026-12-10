@@ -11,7 +11,7 @@
 
 **Test levels in this plan**: E2E UI (manual execution) + Component UI (component-level, stubbed backend).
 **Status**:
-- E2E UI: all 9 cases published as Zephyr Test issues **FS-3516 to FS-3524**, parented under FS-2462, linked to FS-3094, workflow status **Approved** (approved 2026-11-24).
+- E2E UI: all 9 cases published as Zephyr Test issues **FS-3516 to FS-3524**, parented under FS-2462, linked to FS-3094. Approved 2026-11-24; all 9 now **Closed** in Jira with EMTE entered (total 5.25 hours). See §6.1 for execution notes.
 - Component UI: all 9 cases are `Status: Open` with EMTE pending. They need test-reviewer approval and EMTE values before they are published to Jira.
 
 ---
@@ -84,7 +84,7 @@ The FS-3094 production analysis is the reason for the work: of 35 deletions obse
 - The FS-2462 changes are deployed to the target environment in the state each group needs (see §4).
 - px-web-app shows the refusal returned by the backend instead of the fixed generic message (needed for Group E; see §7).
 - Test data per §4 is prepared.
-- E2E Zephyr Test issues FS-3516 to FS-3524 exist at status Approved (confirmed).
+- E2E Zephyr Test issues FS-3516 to FS-3524 exist under FS-2462 (confirmed; all now Closed).
 - Component UI cases are reviewed, set to `Approved` with EMTE values, and published to Jira (pending).
 
 **Exit criteria**
@@ -118,13 +118,30 @@ The FS-3094 production analysis is the reason for the work: of 35 deletions obse
 | F | Refused user create is reported as not completed | Component UI | Pending | US4-AC1, FR-002, FR-005 | Candidate |
 | F | Refused user edit is reported as not completed and previous details stay shown | Component UI | Pending | US4-AC2, FR-002, FR-005 | Candidate |
 
+### 6.1 E2E UI execution status (from Jira)
+
+| Key | Jira status | EMTE (hours) | Execution note in Jira summary |
+|---|---|---|---|
+| FS-3516 | Closed | 0.5 | Tested in Prod |
+| FS-3517 | Closed | 0.25 | |
+| FS-3518 | Closed | 0.75 | N/A, Dev testing |
+| FS-3519 | Closed | 0.25 | |
+| FS-3520 | Closed | 0.5 | |
+| FS-3521 | Closed | 0.75 | |
+| FS-3522 | Closed | 1.0 | N/A, no separate membership |
+| FS-3523 | Closed | 0.5 | |
+| FS-3524 | Closed | 0.75 | |
+| **Total** | **9 of 9 Closed** | **5.25** | |
+
+FS-3518 and FS-3522 were closed as N/A rather than executed as written. FS-3522's note says there is no separate membership, which also affects the membership examples in the first Component UI case (Group E); the reviewer should confirm those examples before approving it.
+
 **Requirement coverage summary**: US1 and US2 (both P1) are covered at both levels. US4 is covered at Component UI level only (AC1, AC2). US3 and US5 have no UI surface and are out of scope for this plan (§2.2).
 
 ---
 
 ## 7. Risks, Assumptions & Known Gaps
 
-- **px-web-app is not in the spec's Cross-Repo Implementation table.** The spec's Assumptions say surfacing the failure "may require changes in the web application and its backing API" and that those repos are not in scope as specified. Today `DeleteUserDialogComponent` (px-web-app) replaces every error with the fixed text "User Deletion is not working right now, please contact customer support…". Until px-web-app is changed, Group E refusal cases and E2E FS-3517 are expected to **fail**. Raise this with engineering before execution so it is treated as a scope decision, not a defect surprise.
+- **px-web-app is not in the spec's Cross-Repo Implementation table.** The spec's Assumptions say surfacing the failure "may require changes in the web application and its backing API" and that those repos are not in scope as specified. Today `DeleteUserDialogComponent` (px-web-app) replaces every error with the fixed text "User Deletion is not working right now, please contact customer support…". That is what the local px-web-app clone shows (last commit 2026-07-08). FS-3517, which checks for a specific message instead of a generic error, has since been Closed in Jira, so the deployed app may already have been updated. Confirm against the current px-web-app before running the Group E refusal cases.
 - **Exact refusal wording is not defined.** The spec requires the message to name the area and obstacle in actionable language but gives no exact text. The Component UI cases use placeholders (`{delete_error_message}`, `{obstacle}`) that the reviewer must fill in once the wording is agreed.
 - **Element identifiers are pending.** Component UI cases reference `{delete_user_dialog}`, `{confirm_input}`, `{delete_button}`, `{add_user_view}`, `{edit_user_view}`, `{record_view}` and `{creator_field}`. Stable `data-testid` values should be agreed before automation.
 - **The spec is still in Draft** and its component list is marked provisional. Re-check the cases if the spec is amended at plan time.
@@ -148,6 +165,6 @@ The FS-3094 production analysis is the reason for the work: of 35 deletions obse
 1. [fs-3094-delete-user-e2e-ui-test-cases.md](./fs-3094-delete-user-e2e-ui-test-cases.md): 9 Gherkin E2E UI test cases (mirrored at `specs/FS-3094/tests/e2e-ui-test-cases.md`)
 2. [fs-3094-delete-user-component-ui-test-cases.md](./fs-3094-delete-user-component-ui-test-cases.md): 9 Gherkin Component UI test cases (mirrored at `specs/FS-3094/tests/component-ui-test-cases.md`)
 3. This test plan (`fs-3094-delete-user-test-plan.md`, with a Word copy `fs-3094-delete-user-test-plan.docx`)
-4. 9 Zephyr Test issues in Jira project FS, parented to FS-2462: **FS-3516 to FS-3524**
+4. 9 Zephyr Test issues in Jira project FS, parented to FS-2462: **FS-3516 to FS-3524** (all Closed)
 5. 9 additional Zephyr Test issues for Groups E and F, after review and approval
 6. A close-out note recording pass/fail per case and stating the §2.2 / §7 gaps, especially the px-web-app scope question and the US3/US5 coverage gap

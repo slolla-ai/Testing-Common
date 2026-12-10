@@ -34,7 +34,7 @@ app_ui: {It must be updated by the test reviewer}
 ```
 
 Automation Recommendation: Candidate\
-Status: Created\
+Status: Closed\
 EMTE: 0.5\
 Traceability: FS-3094 > no clear traceability; FS-2462 > US1-AC2, US1-AC3, FR-002, FR-003, FR-005, SC-004, SC-008
 
@@ -54,7 +54,7 @@ Traceability: FS-3094 > no clear traceability; FS-2462 > US1-AC2, US1-AC3, FR-00
 ```
 
 Automation Recommendation: Candidate\
-Status: Created\
+Status: Closed\
 EMTE: 0.25\
 Traceability: FS-3094 > no clear traceability; FS-2462 > US1-AC2, FR-004, FR-005, SC-005
 
@@ -75,7 +75,7 @@ Traceability: FS-3094 > no clear traceability; FS-2462 > US1-AC2, FR-004, FR-005
 ```
 
 Automation Recommendation: Do Not Automate\
-Status: Created\
+Status: Closed\
 EMTE: 0.75\
 Traceability: FS-3094 > no clear traceability; FS-2462 > FR-001
 
@@ -96,7 +96,7 @@ Traceability: FS-3094 > no clear traceability; FS-2462 > FR-001
 ```
 
 Automation Recommendation: Candidate\
-Status: Created\
+Status: Closed\
 EMTE: 0.25\
 Traceability: FS-3094 > no clear traceability; FS-2462 > US1-AC1, FR-001, SC-008
 
@@ -117,7 +117,7 @@ Traceability: FS-3094 > no clear traceability; FS-2462 > US1-AC1, FR-001, SC-008
 ```
 
 Automation Recommendation: Candidate\
-Status: Created\
+Status: Closed\
 EMTE: 0.5\
 Traceability: FS-3094 > no clear traceability; FS-2462 > US1-AC1, FR-001
 
@@ -142,7 +142,7 @@ Traceability: FS-3094 > no clear traceability; FS-2462 > US1-AC1, FR-001
 ```
 
 Automation Recommendation: Candidate\
-Status: Created\
+Status: Closed\
 EMTE: 0.75\
 Traceability: FS-3094 > no clear traceability; FS-2462 > US2-AC1, US2-AC2, US2-AC3, FR-010, FR-011, SC-003
 
@@ -169,7 +169,7 @@ Traceability: FS-3094 > no clear traceability; FS-2462 > US2-AC1, US2-AC2, US2-A
 ```
 
 Automation Recommendation: Candidate\
-Status: Created\
+Status: Closed\
 EMTE: 1.0\
 Traceability: FS-3094 > no clear traceability; FS-2462 > US1-AC2, US1-AC3, US2-AC4, FR-005, FR-006
 
@@ -190,7 +190,7 @@ Traceability: FS-3094 > no clear traceability; FS-2462 > US1-AC2, US1-AC3, US2-A
 ```
 
 Automation Recommendation: Do Not Automate\
-Status: Created\
+Status: Closed\
 EMTE: 0.5\
 Traceability: FS-3094 > no clear traceability; FS-2462 > EC-1, EC-2, FR-007
 
@@ -215,7 +215,7 @@ Traceability: FS-3094 > no clear traceability; FS-2462 > EC-1, EC-2, FR-007
 ```
 
 Automation Recommendation: Candidate\
-Status: Created\
+Status: Closed\
 EMTE: 0.75\
 Traceability: FS-3094 > no clear traceability
 
